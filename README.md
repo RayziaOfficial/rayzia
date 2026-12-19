@@ -68,7 +68,10 @@ Connect Claude Code, Codex, Cursor or any agent that speaks MCP. It works in the
 
 <sub>One prompt in Claude Code, one cafe menu in the editor. A real take, sped up.</sub>
 
-Set it up from [**rayzia-mcp**](https://github.com/RayziaOfficial/rayzia-mcp), the open source server. MCP is part of Pro and of its 14-day trial.
+- [**MCP Live**](https://rayzia.com/mcp/live/), ready to use: your agent works in the browser tab you have open. Set it up from [**rayzia-mcp**](https://github.com/RayziaOfficial/rayzia-mcp), the open source server.
+- [**MCP Cloud**](https://rayzia.com/mcp/cloud/), coming soon: your agent connects by a URL and the editor runs on our servers, with no tab open.
+
+MCP Live is part of Pro and of its 14-day trial.
 
 Or ask the AI Agent inside Rayzia: say what you need, and it builds the design on the page with credits.
 
@@ -98,7 +101,7 @@ Pick a job. Each page shows the piece being made in the real editor.
 | Cloud files | 5 | Unlimited |
 | Templates and assets | A limited set | Every premium one |
 | AI Agent | With a credit pack | 500 credits every month |
-| MCP | | Yes |
+| MCP Live | | Yes |
 
 The 14-day Pro trial needs no credit card. Teams: see [pricing](https://rayzia.com/pricing/).
 
