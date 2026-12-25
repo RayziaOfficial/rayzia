@@ -2,7 +2,7 @@
 
 # Design, draw, generate and plan together,<br>in one browser tab.
 
-**Rayzia** is an online design app: a real vector editor, templates, photo editing, a whiteboard<br>and floor plans in 2D and 3D. Nothing to install.
+**Rayzia** is an online design app: a real vector editor, templates, photo editing, logos and icons,<br>a whiteboard, and floor plans in 2D and 3D. Nothing to install.
 
 <a href="https://rayzia.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-rayzia-light.png"><img src="assets/btn-rayzia-dark.png" width="144" alt="Open Rayzia"></picture></a> <a href="https://github.com/RayziaOfficial/rayzia-mcp"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-mcp-light.png"><img src="assets/btn-mcp-dark.png" width="200" alt="Connect your agent"></picture></a>
 
@@ -10,13 +10,13 @@
 
 <br>
 
-<a href="https://rayzia.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/window-light.png"><img src="assets/window-dark.png" width="840" alt="The Rayzia vector editor with a poster open: paths, type and layers"></picture></a>
+<a href="https://rayzia.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/window-light.webp"><img src="assets/window-dark.webp" width="840" alt="Rayzia Vector: two koi drawn with the Pen, with the tools on the left and colour, stroke and layers on the right"></picture></a>
 
 <br><br>
 
 ## Rayzia apps
 
-<a href="https://rayzia.com/app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-ai-light.png"><img src="assets/app-ai-dark.png" width="200" alt="AI Design: design it with the AI Agent"></picture></a> <a href="https://rayzia.com/ai-generator/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-gen-light.png"><img src="assets/app-gen-dark.png" width="200" alt="Generate: pictures and vectors from words"></picture></a> <a href="https://rayzia.com/design/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-design-light.png"><img src="assets/app-design-dark.png" width="200" alt="Design: templates and easy layouts"></picture></a> <a href="https://rayzia.com/vector/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-vector-light.png"><img src="assets/app-vector-dark.png" width="200" alt="Vector: the Pen, paths and live effects"></picture></a> <a href="https://rayzia.com/pixel/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-pixel-light.png"><img src="assets/app-pixel-dark.png" width="200" alt="Pixel: photo editing"></picture></a> <a href="https://rayzia.com/online-whiteboard/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-board-light.png"><img src="assets/app-board-dark.png" width="200" alt="Board: a whiteboard for ideas, together"></picture></a> <a href="https://rayzia.com/floor-plan-maker/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-floorplan-light.png"><img src="assets/app-floorplan-dark.png" width="200" alt="Floor plan: home plans in 2D and 3D"></picture></a> <a href="https://rayzia.com/my-assets/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-assets-light.png"><img src="assets/app-assets-dark.png" width="200" alt="Assets: everything you made, in folders"></picture></a>
+<a href="https://rayzia.com/app/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-ai-light.png"><img src="assets/app-ai-dark.png" width="156" alt="AI Agent: say what you need, it designs it"></picture></a> <a href="https://rayzia.com/ai-generator/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-gen-light.png"><img src="assets/app-gen-dark.png" width="156" alt="Generate: pictures and vectors from words"></picture></a> <a href="https://rayzia.com/design/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-design-light.png"><img src="assets/app-design-dark.png" width="156" alt="Layout: templates and easy layouts"></picture></a> <a href="https://rayzia.com/vector/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-vector-light.png"><img src="assets/app-vector-dark.png" width="156" alt="Vector: the Pen, paths and live effects"></picture></a> <a href="https://rayzia.com/pixel/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-pixel-light.png"><img src="assets/app-pixel-dark.png" width="156" alt="Pixel: photo editing"></picture></a> <a href="https://rayzia.com/online-whiteboard/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-board-light.png"><img src="assets/app-board-dark.png" width="156" alt="Board: a whiteboard for ideas, together"></picture></a> <a href="https://rayzia.com/floor-plan-maker/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-floorplan-light.png"><img src="assets/app-floorplan-dark.png" width="156" alt="Floor plan: home plans in 2D and 3D"></picture></a> <a href="https://rayzia.com/make/logo/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-logo-light.png"><img src="assets/app-logo-dark.png" width="156" alt="Logo: your name in a logo, every file"></picture></a> <a href="https://rayzia.com/make/icons/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-icon-light.png"><img src="assets/app-icon-dark.png" width="156" alt="Icon: icon sets that match"></picture></a> <a href="https://rayzia.com/my-assets/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/app-assets-light.png"><img src="assets/app-assets-dark.png" width="156" alt="Assets: everything you made, in folders"></picture></a>
 
 </div>
 
@@ -30,19 +30,25 @@ Layout, Vector and Pixel work on the same document. Switch any time and nothing 
 
 Posters, posts, menus and cards from templates. Every word, colour and shape stays editable.
 
-<a href="https://rayzia.com/design/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/layout-light.webp"><img src="assets/layout-dark.webp" width="840" alt="Layout mode: a sale design as a post, a story and a poster"></picture></a>
+<a href="https://rayzia.com/design/"><img src="assets/layout.webp" width="840" alt="Layout mode: a cafe menu open, with the panel of templates, photos, tables and charts"></a>
 
 ### Vector
 
 Pen and anchors, Shape Builder, gradients and mesh, blends, type on a path, 3D and live effects.
 
-<a href="https://rayzia.com/vector/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/vector-light.webp"><img src="assets/vector-dark.webp" width="840" alt="Vector mode: editing type on a path, with the layers and the appearance of the text"></picture></a>
+<a href="https://rayzia.com/vector/"><img src="assets/vector.webp" width="840" alt="Vector mode: a harbour at night, with the colour, stroke and layers of the boat"></a>
 
 ### Pixel
 
 Remove a background, select a subject, adjust the colour, retouch with layers and masks.
 
-<a href="https://rayzia.com/pixel/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/pixel-light.webp"><img src="assets/pixel-dark.webp" width="840" alt="Pixel mode: a photo edit with adjustment layers"></picture></a>
+<a href="https://rayzia.com/pixel/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/pixel-light.webp"><img src="assets/pixel-dark.webp" width="840" alt="Pixel mode: a photo open, with the adjustments, colour and layers beside it"></picture></a>
+
+<br>
+
+## A logo or an icon set
+
+[**Logo**](https://rayzia.com/make/logo/) puts your name in a logo and gives you every file. [**Icon**](https://rayzia.com/make/icons/) makes a set where all the icons match.
 
 <br>
 
@@ -100,10 +106,10 @@ Pick a job. Each page shows the piece being made in the real editor.
 | Export | SVG, PNG, JPG, WebP | Also PDF |
 | Cloud files | 5 | Unlimited |
 | Templates and assets | A limited set | Every premium one |
-| AI Agent | With a credit pack | 500 credits every month |
+| AI Agent | 30 credits for a new account, for a limited number of people a day, then credit packs | 500 credits every month |
 | MCP Live | | Yes |
 
-The 14-day Pro trial needs no credit card. Teams: see [pricing](https://rayzia.com/pricing/).
+The 14-day Pro trial comes with 150 credits and needs no credit card. Teams: see [pricing](https://rayzia.com/pricing/).
 
 ## Questions
 
